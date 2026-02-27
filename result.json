@@ -1,0 +1,829 @@
+{
+    "status": "partial",
+    "results": {
+        "drawings_2d": [
+            {
+                "url": "https://inticore.s3.ap-south-1.amazonaws.com/6d5ea930-3033-44ff-957d-061f3390168a/normal/1772002064615-3584-2_New.pdf",
+                "status": "success",
+                "data": {
+                    "job_id": "bee761e6-9972-40b0-a4fc-5a5ec45e2a7e",
+                    "pdf_filename": "1772002064615-3584-2_New.pdf",
+                    "processing_time_seconds": 51.4,
+                    "vlm_stages_ran": true,
+                    "part_summary": {
+                        "schema_version": "1.0.0",
+                        "stage": 8,
+                        "generated_at": "2026-02-25T08:41:37.870263+00:00",
+                        "source_pdf": null,
+                        "pipeline_version": "1.0.0",
+                        "drawing_metadata": {
+                            "part_name": "GL Charge Air Body",
+                            "part_number": "Patt No. GL42",
+                            "material": "Aluminiuim BS EN 1706 EN AC-44100",
+                            "specification": "BS EN 1706",
+                            "units": "mm",
+                            "scale": "1:1",
+                            "drawn_by": "G.S. BRADLEY",
+                            "checked_by": null,
+                            "drawing_number": "3584-2",
+                            "date": "2 Feb 2011",
+                            "machined_weight_kg": "4.1",
+                            "finish": null
+                        },
+                        "part_envelope": {
+                            "overall_length_mm": 362,
+                            "overall_length_tolerance": "±0.3",
+                            "overall_width_mm": 272,
+                            "overall_width_tolerance": null,
+                            "overall_height_mm": 130,
+                            "overall_height_tolerance": null,
+                            "envelope_source_dimension_ids": [
+                                "dim_011",
+                                "dim_041"
+                            ]
+                        },
+                        "primary_bores": [
+                            {
+                                "semantic_label": "main_bore",
+                                "diameter_mm": 163,
+                                "tolerance": "+0.2\n+0.1",
+                                "quantity": 2,
+                                "depth_mm": null,
+                                "location_description": "both ends",
+                                "requires_machining": true,
+                                "source_dimension_ids": [
+                                    "dim_024"
+                                ]
+                            }
+                        ],
+                        "outer_diameters": [
+                            {
+                                "semantic_label": "outer_diameter",
+                                "diameter_mm": 154,
+                                "tolerance": null,
+                                "location_description": "mating flange",
+                                "source_dimension_ids": []
+                            },
+                            {
+                                "semantic_label": "collar_diameter",
+                                "diameter_mm": 79,
+                                "tolerance": null,
+                                "location_description": "pipe connection",
+                                "source_dimension_ids": [
+                                    "dim_005",
+                                    "dim_006"
+                                ]
+                            },
+                            {
+                                "semantic_label": "collar_diameter",
+                                "diameter_mm": 76,
+                                "tolerance": null,
+                                "location_description": "pipe connection",
+                                "source_dimension_ids": [
+                                    "dim_007",
+                                    "dim_008"
+                                ]
+                            },
+                            {
+                                "semantic_label": "collar_diameter",
+                                "diameter_mm": 66,
+                                "tolerance": null,
+                                "location_description": "pipe connection",
+                                "source_dimension_ids": [
+                                    "dim_009",
+                                    "dim_010"
+                                ]
+                            }
+                        ],
+                        "wall_thickness": {
+                            "nominal_mm": 6,
+                            "source": "note",
+                            "note": "General Wall Thickness To Be 6mm"
+                        },
+                        "radii": [
+                            {
+                                "semantic_label": "fillet_radius",
+                                "value_mm": 11,
+                                "quantity": 4,
+                                "location_description": "flange edge",
+                                "source_dimension_ids": []
+                            },
+                            {
+                                "semantic_label": "fillet_radius",
+                                "value_mm": 12,
+                                "quantity": 6,
+                                "location_description": "body",
+                                "source_dimension_ids": []
+                            },
+                            {
+                                "semantic_label": "fillet_radius",
+                                "value_mm": 5,
+                                "quantity": 4,
+                                "location_description": "connector flange",
+                                "source_dimension_ids": [
+                                    "dim_014"
+                                ]
+                            },
+                            {
+                                "semantic_label": "edge_radius",
+                                "value_mm": 3,
+                                "quantity": 6,
+                                "location_description": "edge",
+                                "source_dimension_ids": [
+                                    "dim_012"
+                                ]
+                            }
+                        ],
+                        "hole_features": [
+                            {
+                                "semantic_label": "tapped_hole",
+                                "diameter_mm": null,
+                                "thread_spec": "M10 x 25mm Deep",
+                                "depth_mm": 25,
+                                "drill_depth_mm": 28,
+                                "quantity": 8,
+                                "location_description": "4 each end",
+                                "source": "annotation_text",
+                                "annotation_text": "4 ~ Holes Each End, Tapped M10 x 25mm Deep Drill 28mm Deep"
+                            },
+                            {
+                                "semantic_label": "drain_hole",
+                                "diameter_mm": null,
+                                "thread_spec": "1/4\" BSP x 10mm Deep",
+                                "depth_mm": 10,
+                                "drill_depth_mm": null,
+                                "quantity": 4,
+                                "location_description": "2 each side",
+                                "source": "annotation_text",
+                                "annotation_text": "2 ~ Drain Holes Drill Through & Tap 1/4\" BSP x 10mm Deep"
+                            },
+                            {
+                                "semantic_label": "tapped_hole",
+                                "diameter_mm": null,
+                                "thread_spec": "M10 x 15mm Deep",
+                                "depth_mm": 15,
+                                "drill_depth_mm": 18,
+                                "quantity": 4,
+                                "location_description": "bottom face",
+                                "source": "annotation_text",
+                                "annotation_text": "4 ~ Mounting Holes Tapped- M10 x 15mm Deep, Drill 18mm Deep"
+                            },
+                            {
+                                "semantic_label": "blind_hole",
+                                "diameter_mm": 3,
+                                "thread_spec": null,
+                                "depth_mm": 5,
+                                "drill_depth_mm": null,
+                                "quantity": 2,
+                                "location_description": "bottom face",
+                                "source": "annotation_text",
+                                "annotation_text": "2 ~ Holes Drill Ø3mm x 5mm Deep"
+                            }
+                        ],
+                        "key_linear_dimensions": [
+                            {
+                                "semantic_label": "bolt_pattern_spacing",
+                                "value_mm": 124,
+                                "tolerance": "±0.2",
+                                "description": "Bolt hole spacing on the circular flanges",
+                                "source_dimension_ids": []
+                            },
+                            {
+                                "semantic_label": "bolt_pattern_spacing",
+                                "value_mm": 90,
+                                "tolerance": "±1",
+                                "description": "Drain boss spacing on the circular flange",
+                                "source_dimension_ids": []
+                            },
+                            {
+                                "semantic_label": "bolt_pattern_spacing",
+                                "value_mm": 120,
+                                "tolerance": null,
+                                "description": "Drain boss spacing on the circular flange",
+                                "source_dimension_ids": []
+                            },
+                            {
+                                "semantic_label": "port_spacing",
+                                "value_mm": 272,
+                                "tolerance": null,
+                                "description": "Center distance between the two pipe connections",
+                                "source_dimension_ids": [
+                                    "dim_004"
+                                ]
+                            },
+                            {
+                                "semantic_label": "face_to_face",
+                                "value_mm": 52,
+                                "tolerance": null,
+                                "description": "Distance between mounting faces of side bosses",
+                                "source_dimension_ids": [
+                                    "dim_030",
+                                    "dim_043"
+                                ]
+                            },
+                            {
+                                "semantic_label": "other",
+                                "value_mm": 65,
+                                "tolerance": null,
+                                "description": "Distance from part center to mounting hole center",
+                                "source_dimension_ids": [
+                                    "dim_029",
+                                    "dim_036"
+                                ]
+                            },
+                            {
+                                "semantic_label": "other",
+                                "value_mm": 108,
+                                "tolerance": null,
+                                "description": "Spacing of mounting features on side face.",
+                                "source_dimension_ids": []
+                            }
+                        ],
+                        "toleranced_surfaces": [
+                            {
+                                "dimension_id": "dim_024",
+                                "description": "Main bore diameter",
+                                "nominal_mm": 163,
+                                "tolerance": "+0.2\n+0.1",
+                                "criticality": "high",
+                                "requires_machining": true
+                            },
+                            {
+                                "dimension_id": "dim_032",
+                                "description": "Overall length",
+                                "nominal_mm": 362,
+                                "tolerance": "±0.3",
+                                "criticality": "medium",
+                                "requires_machining": true
+                            }
+                        ],
+                        "general_notes": [
+                            "Full Part Number - GL042-3584-2AL",
+                            "Material - Aluminiuim BS EN 1706 EN AC-44100",
+                            "Allow 3mm On Casting For Machining",
+                            "General Wall Thickness To Be 6mm",
+                            "Remove All Burr And Sharp Edges",
+                            "Casting To Be Compliant With QC7/QC13 Standards",
+                            "Machined Weight - 4.1Kg",
+                            "Machine At",
+                            "Do Not Scale - If In Doubt Ask!"
+                        ],
+                        "casting_information": {
+                            "is_casting": true,
+                            "casting_allowance_mm": 3,
+                            "casting_standard": "QC7/QC13",
+                            "pattern_number": "GL42"
+                        },
+                        "unresolved_dimensions": [],
+                        "summary_confidence": {
+                            "overall": "high",
+                            "metadata_confidence": "high",
+                            "envelope_confidence": "high",
+                            "bore_confidence": "high",
+                            "notes": null
+                        },
+                        "pipeline_audit": {
+                            "total_dimensions_from_stage7": 52,
+                            "dimensions_passed_pre_filter": 46,
+                            "dimensions_discarded": 6,
+                            "discard_log": [
+                                {
+                                    "dimension_id": "dim_013",
+                                    "value_mm": 0,
+                                    "raw_ocr_text": "0",
+                                    "discard_reason": "Rule 1: ZERO_VALUE flag on deterministic dim — likely OCR artifact"
+                                },
+                                {
+                                    "dimension_id": "dim_031",
+                                    "value_mm": 9,
+                                    "raw_ocr_text": "9",
+                                    "discard_reason": "Rule 2: OCR confidence 0.14 < 0.20 with no VLM backing"
+                                },
+                                {
+                                    "dimension_id": "dim_032",
+                                    "value_mm": 7,
+                                    "raw_ocr_text": "7",
+                                    "discard_reason": "Rule 5: Single-digit '7' at OCR conf 0.39 < 0.40, no VLM"
+                                },
+                                {
+                                    "dimension_id": "dim_034",
+                                    "value_mm": 0,
+                                    "raw_ocr_text": "00",
+                                    "discard_reason": "Rule 1: ZERO_VALUE flag on deterministic dim — likely OCR artifact"
+                                },
+                                {
+                                    "dimension_id": "dim_045",
+                                    "value_mm": 8,
+                                    "raw_ocr_text": "8",
+                                    "discard_reason": "Rule 5: Single-digit '8' at OCR conf 0.25 < 0.40, no VLM"
+                                },
+                                {
+                                    "dimension_id": "dim_046",
+                                    "value_mm": 14,
+                                    "raw_ocr_text": "14",
+                                    "discard_reason": "Rule 2: OCR confidence 0.19 < 0.20 with no VLM backing"
+                                }
+                            ],
+                            "vlm_model_used": "gemini-2.0-flash",
+                            "page_image_used": true,
+                            "stage7_metadata_overridden": true,
+                            "review_recommended": false,
+                            "review_items": []
+                        }
+                    }
+                },
+                "error": null,
+                "processing_time_ms": 51498.53
+            }
+        ],
+        "models_3d": [
+            {
+                "url": "https://inticore.s3.ap-south-1.amazonaws.com/6d5ea930-3033-44ff-957d-061f3390168a/3d/1772002063842-GL042-3584-2AL__1___1_.stp",
+                "status": "success",
+                "data": {
+                    "job_id": "4b312602-faee-48b5-9c9c-5bd8afd926e8",
+                    "status": "success",
+                    "file_url": "https://inticore.s3.ap-south-1.amazonaws.com/6d5ea930-3033-44ff-957d-061f3390168a/3d/1772002063842-GL042-3584-2AL__1___1_.stp",
+                    "file": {
+                        "name": "step_analysis_a8hug223.stp",
+                        "size_bytes": 1833718,
+                        "units": "mm",
+                        "analysed_at": "2026-02-25T08:40:54.118356+00:00"
+                    },
+                    "geometry": {
+                        "volume_mm3": 1513183.764677708,
+                        "surface_area_mm2": 445856.31985032256,
+                        "bounding_box_mm": {
+                            "length": 925.3022825385478,
+                            "width": 225.40436315261445,
+                            "height": 362.0131385408457
+                        },
+                        "max_dimension_mm": 925.3022825385478,
+                        "aspect_ratio": 4.105077069480034,
+                        "material_utilisation_pct": 2,
+                        "solid_count": 1,
+                        "solids": [
+                            {
+                                "solid_id": 1,
+                                "volume_mm3": 1513183.764677708,
+                                "surface_area_mm2": 445856.31985032256,
+                                "bounding_box_mm": {
+                                    "length": 925.3022825385478,
+                                    "width": 225.40436315261445,
+                                    "height": 362.0131385408457
+                                },
+                                "center_of_gravity": {
+                                    "x": 0.924182539564558,
+                                    "y": -0.46091628971082743,
+                                    "z": -181.00044994716995
+                                }
+                            }
+                        ]
+                    },
+                    "structure": {
+                        "solid_count": 1,
+                        "face_count": 561,
+                        "surface_breakdown": {
+                            "planar": 109,
+                            "cylindrical": 119,
+                            "freeform": 225,
+                            "other": 108
+                        }
+                    },
+                    "holes": {
+                        "total_count": 94,
+                        "through_count": 1,
+                        "blind_count": 8,
+                        "unknown_count": 85,
+                        "unique_diameters": 13,
+                        "most_common_diameter_mm": 6,
+                        "has_non_standard_sizes": true,
+                        "size_distribution": {
+                            "6.0": 42,
+                            "11.445": 2,
+                            "24.0": 6,
+                            "166.0": 1,
+                            "154.0": 3,
+                            "3.0": 2,
+                            "8.376": 12,
+                            "5.9": 4,
+                            "22.0": 8,
+                            "66.0": 2,
+                            "146.0": 4,
+                            "170.0": 6,
+                            "76.0": 2
+                        }
+                    },
+                    "fillets": {
+                        "total_count": 68,
+                        "unique_radii": 3,
+                        "smallest_radius_mm": 2.5,
+                        "largest_radius_mm": 6,
+                        "requires_tight_tolerance": false,
+                        "radius_distribution": {
+                            "2.5": 4,
+                            "3.0": 60,
+                            "6.0": 4
+                        }
+                    },
+                    "manufacturing": {
+                        "complexity_score": 0.8888,
+                        "complexity_band": "very_complex",
+                        "suggested_process": "CNC Machining (Multi-Axis)",
+                        "process_confidence": "high",
+                        "flags": {
+                            "critical": [
+                                {
+                                    "code": "VERY_COMPLEX_PART",
+                                    "message": "Very high complexity score (0.8888). This part requires experienced machinist and careful process planning. Extended lead time recommended."
+                                }
+                            ],
+                            "warning": [
+                                {
+                                    "code": "HIGH_FACE_COUNT",
+                                    "message": "High geometric complexity (561 faces). CAM programming time will be significant."
+                                },
+                                {
+                                    "code": "HIGH_HOLE_COUNT",
+                                    "message": "High number of holes (94). Significant drilling/boring cycle time."
+                                },
+                                {
+                                    "code": "MANY_HOLE_SIZES",
+                                    "message": "Multiple hole diameters detected (13 unique sizes). Requires multiple tool changes — increases setup time."
+                                },
+                                {
+                                    "code": "NON_STANDARD_HOLES",
+                                    "message": "Non-standard hole diameter(s) detected. Custom drill bits or reaming operations may be required."
+                                }
+                            ],
+                            "info": [
+                                {
+                                    "code": "LARGE_VOLUME",
+                                    "message": "Large part volume (1,513,184 mm³). Consider material cost and raw stock availability."
+                                },
+                                {
+                                    "code": "HIGH_SURFACE_AREA",
+                                    "message": "Large surface area (445,856 mm²). Finishing and coating operations will be significant."
+                                },
+                                {
+                                    "code": "FREEFORM_SURFACES_PRESENT",
+                                    "message": "Freeform surfaces detected (225 B-Spline, 0 Bezier). Requires multi-axis CNC or casting process."
+                                }
+                            ]
+                        },
+                        "flag_summary": {
+                            "critical": 1,
+                            "warning": 4,
+                            "info": 3,
+                            "total": 8
+                        }
+                    },
+                    "processing_time_ms": 6991,
+                    "error": null
+                },
+                "error": null,
+                "processing_time_ms": 7719.03
+            }
+        ],
+        "documents": [
+            {
+                "url": "https://s3.amazonaws.com/bucket/spec.docx",
+                "status": "error",
+                "data": null,
+                "error": "Service returned 502: Bad Gateway",
+                "processing_time_ms": 1586.2
+            }
+        ]
+    },
+    "comparison": [
+        {
+            "drawing_file": "https://inticore.s3.ap-south-1.amazonaws.com/6d5ea930-3033-44ff-957d-061f3390168a/normal/1772002064615-3584-2_New.pdf",
+            "model_file": "https://inticore.s3.ap-south-1.amazonaws.com/6d5ea930-3033-44ff-957d-061f3390168a/3d/1772002063842-GL042-3584-2AL__1___1_.stp",
+            "comparison_result": {
+                "status": "mismatch",
+                "envelope": [
+                    {
+                        "dimension": "length (2D) ↔ height (3D)",
+                        "2d_value_mm": 362,
+                        "3d_value_mm": 362.0131,
+                        "deviation_mm": 0.0131,
+                        "deviation_pct": 0.0036,
+                        "status": "pass",
+                        "axis_aligned": false
+                    },
+                    {
+                        "dimension": "width",
+                        "2d_value_mm": 272,
+                        "3d_value_mm": 225.4044,
+                        "deviation_mm": 46.5956,
+                        "deviation_pct": 17.1307,
+                        "status": "mismatch",
+                        "axis_aligned": true
+                    },
+                    {
+                        "dimension": "height (2D) ↔ length (3D)",
+                        "2d_value_mm": 130,
+                        "3d_value_mm": 925.3023,
+                        "deviation_mm": 795.3023,
+                        "deviation_pct": 611.771,
+                        "status": "mismatch",
+                        "axis_aligned": false
+                    }
+                ],
+                "primary_bore": {
+                    "2d_diameter_mm": 163,
+                    "3d_diameter_mm": 166,
+                    "deviation_mm": 3,
+                    "deviation_pct": 1.8405,
+                    "status": "pass"
+                },
+                "hole_count": {
+                    "2d_count": 18,
+                    "3d_count": 94,
+                    "difference": 76,
+                    "status": "info"
+                },
+                "metadata": {
+                    "part_name": "GL Charge Air Body",
+                    "material": "Aluminiuim BS EN 1706 EN AC-44100",
+                    "part_number": "Patt No. GL42"
+                },
+                "summary": {
+                    "message": "CRITICAL: Extreme dimensional mismatch in 1 dimension(s) (height (2D) ↔ length (3D)). Possible causes: wrong STEP file uploaded, assembly vs single part, or model contains extended fixture geometry. Please verify.",
+                    "confidence": "high",
+                    "dimensions_compared": 3,
+                    "pass": 1,
+                    "warning": 0,
+                    "mismatch": 2,
+                    "extreme_mismatches": 1
+                }
+            },
+            "error": null
+        }
+    ],
+    "estimation_data": [
+        {
+            "drawing_file": "https://inticore.s3.ap-south-1.amazonaws.com/6d5ea930-3033-44ff-957d-061f3390168a/normal/1772002064615-3584-2_New.pdf",
+            "model_file": "https://inticore.s3.ap-south-1.amazonaws.com/6d5ea930-3033-44ff-957d-061f3390168a/3d/1772002063842-GL042-3584-2AL__1___1_.stp",
+            "estimation_data": {
+                "meta": {
+                    "job_id_2d": "bee761e6-9972-40b0-a4fc-5a5ec45e2a7e",
+                    "job_id_3d": "4b312602-faee-48b5-9c9c-5bd8afd926e8",
+                    "generated_at": "2026-02-25T08:41:37.876958+00:00",
+                    "pipeline_version": "1.0.0",
+                    "data_confidence": "high",
+                    "review_required": false,
+                    "review_reason": null
+                },
+                "part_identity": {
+                    "part_name": "GL Charge Air Body",
+                    "part_number": "GL042-3584-2AL",
+                    "pattern_number": "GL42",
+                    "drawing_number": "3584-2",
+                    "drawing_date": "2 Feb 2011",
+                    "drawn_by": "G.S. BRADLEY"
+                },
+                "material": {
+                    "name": "Aluminiuim",
+                    "spec": "Aluminiuim BS EN 1706 EN AC-44100",
+                    "standard": "BS EN 1706"
+                },
+                "envelope": {
+                    "source": "2D",
+                    "length_mm": 362,
+                    "length_tolerance": "±0.3",
+                    "width_mm": 272,
+                    "width_tolerance": null,
+                    "height_mm": 130,
+                    "height_tolerance": null,
+                    "envelope_3d_sanity_check": {
+                        "length_mm": 925.3023,
+                        "width_mm": 225.4044,
+                        "height_mm": 362.0131,
+                        "status": "mismatch",
+                        "flag": "EXTREME_MISMATCH — verify STEP file before estimating"
+                    }
+                },
+                "geometry_complexity": {
+                    "source": "3D",
+                    "volume_mm3": 1513183.76,
+                    "surface_area_mm2": 445856.32,
+                    "solid_count": 1,
+                    "face_count": 561,
+                    "surface_breakdown": {
+                        "planar": 109,
+                        "cylindrical": 119,
+                        "freeform": 225,
+                        "other": 108
+                    },
+                    "material_utilisation_pct": 2,
+                    "aspect_ratio": 4.11,
+                    "complexity_score": 0.8888,
+                    "complexity_band": "very_complex"
+                },
+                "bores": {
+                    "source": "2D",
+                    "primary_bores": [
+                        {
+                            "label": "main_bore",
+                            "diameter_mm": 163,
+                            "tolerance": "+0.2\n+0.1",
+                            "quantity": 2,
+                            "location": "both ends",
+                            "requires_machining": true
+                        }
+                    ],
+                    "3d_verification": {
+                        "detected_bore_diameter_mm": 166,
+                        "deviation_from_2d_mm": 3,
+                        "deviation_pct": 1.84,
+                        "status": "pass"
+                    }
+                },
+                "holes": {
+                    "source": "2D+3D",
+                    "2d_features": [
+                        {
+                            "label": "tapped_hole",
+                            "quantity": 8,
+                            "location": "4 each end",
+                            "thread_spec": "M10 x 25mm Deep",
+                            "drill_depth_mm": 28,
+                            "depth_mm": 25
+                        },
+                        {
+                            "label": "drain_hole",
+                            "quantity": 4,
+                            "location": "2 each side",
+                            "thread_spec": "1/4\" BSP x 10mm Deep",
+                            "depth_mm": 10
+                        },
+                        {
+                            "label": "tapped_hole",
+                            "quantity": 4,
+                            "location": "bottom face",
+                            "thread_spec": "M10 x 15mm Deep",
+                            "drill_depth_mm": 18,
+                            "depth_mm": 15
+                        },
+                        {
+                            "label": "blind_hole",
+                            "quantity": 2,
+                            "location": "bottom face",
+                            "depth_mm": 5,
+                            "diameter_mm": 3
+                        }
+                    ],
+                    "3d_hole_summary": {
+                        "total_count": 94,
+                        "unique_diameters": 13,
+                        "most_common_diameter_mm": 6,
+                        "has_non_standard_sizes": true,
+                        "size_distribution": {
+                            "6.0": 42,
+                            "11.445": 2,
+                            "24.0": 6,
+                            "166.0": 1,
+                            "154.0": 3,
+                            "3.0": 2,
+                            "8.376": 12,
+                            "5.9": 4,
+                            "22.0": 8,
+                            "66.0": 2,
+                            "146.0": 4,
+                            "170.0": 6,
+                            "76.0": 2
+                        }
+                    }
+                },
+                "fillets": {
+                    "source": "2D+3D",
+                    "2d_defined": [
+                        {
+                            "label": "fillet_radius",
+                            "radius_mm": 11,
+                            "quantity": 4,
+                            "location": "flange edge"
+                        },
+                        {
+                            "label": "fillet_radius",
+                            "radius_mm": 12,
+                            "quantity": 6,
+                            "location": "body"
+                        },
+                        {
+                            "label": "fillet_radius",
+                            "radius_mm": 5,
+                            "quantity": 4,
+                            "location": "connector flange"
+                        },
+                        {
+                            "label": "edge_radius",
+                            "radius_mm": 3,
+                            "quantity": 6,
+                            "location": "edge"
+                        }
+                    ],
+                    "3d_summary": {
+                        "total_count": 68,
+                        "smallest_radius_mm": 2.5,
+                        "largest_radius_mm": 6,
+                        "unique_radii": 3,
+                        "requires_tight_tolerance": false,
+                        "radius_distribution": {
+                            "2.5": 4,
+                            "3.0": 60,
+                            "6.0": 4
+                        }
+                    }
+                },
+                "toleranced_surfaces": {
+                    "source": "2D",
+                    "surfaces": [
+                        {
+                            "description": "Main bore diameter",
+                            "nominal_mm": 163,
+                            "tolerance": "+0.2\n+0.1",
+                            "criticality": "high",
+                            "requires_machining": true
+                        },
+                        {
+                            "description": "Overall length",
+                            "nominal_mm": 362,
+                            "tolerance": "±0.3",
+                            "criticality": "medium",
+                            "requires_machining": true
+                        }
+                    ],
+                    "tight_tolerance_count": 2
+                },
+                "casting": {
+                    "source": "2D",
+                    "is_casting": true,
+                    "casting_allowance_mm": 3,
+                    "casting_standard": "QC7/QC13",
+                    "pattern_number": "GL42",
+                    "machined_weight_kg": 4.1,
+                    "wall_thickness_mm": 6
+                },
+                "manufacturing_flags": {
+                    "source": "3D",
+                    "suggested_process": "CNC Machining (Multi-Axis)",
+                    "process_confidence": "high",
+                    "complexity_score": 0.8888,
+                    "complexity_band": "very_complex",
+                    "critical": [
+                        "VERY_COMPLEX_PART — Very high complexity score (0.8888). This part requires experienced machinist and careful process planning. Extended lead time recommended."
+                    ],
+                    "warnings": [
+                        "HIGH_FACE_COUNT — High geometric complexity (561 faces). CAM programming time will be significant.",
+                        "HIGH_HOLE_COUNT — High number of holes (94). Significant drilling/boring cycle time.",
+                        "MANY_HOLE_SIZES — Multiple hole diameters detected (13 unique sizes). Requires multiple tool changes — increases setup time.",
+                        "NON_STANDARD_HOLES — Non-standard hole diameter(s) detected. Custom drill bits or reaming operations may be required."
+                    ],
+                    "info": [
+                        "LARGE_VOLUME — Large part volume (1,513,184 mm³). Consider material cost and raw stock availability.",
+                        "HIGH_SURFACE_AREA — Large surface area (445,856 mm²). Finishing and coating operations will be significant.",
+                        "FREEFORM_SURFACES_PRESENT — Freeform surfaces detected (225 B-Spline, 0 Bezier). Requires multi-axis CNC or casting process."
+                    ],
+                    "flag_summary": {
+                        "critical": 1,
+                        "warning": 4,
+                        "info": 3,
+                        "total": 8
+                    }
+                },
+                "general_notes": {
+                    "source": "2D",
+                    "notes": [
+                        "Full Part Number - GL042-3584-2AL",
+                        "Material - Aluminiuim BS EN 1706 EN AC-44100",
+                        "Allow 3mm On Casting For Machining",
+                        "General Wall Thickness To Be 6mm",
+                        "Remove All Burr And Sharp Edges",
+                        "Casting To Be Compliant With QC7/QC13 Standards",
+                        "Machined Weight - 4.1Kg",
+                        "Machine At",
+                        "Do Not Scale - If In Doubt Ask!"
+                    ]
+                }
+            },
+            "error": null
+        }
+    ],
+    "summary": {
+        "total_files": 3,
+        "successful": 2,
+        "failed": 1,
+        "success_rate": "66.7%",
+        "breakdown": {
+            "2D_drawings": 1,
+            "3D_models": 1,
+            "documents": 1
+        }
+    },
+    "total_processing_time_ms": 51499.8,
+    "errors": [
+        "https://s3.amazonaws.com/bucket/spec.docx: Service returned 502: Bad Gateway"
+    ]
+}
